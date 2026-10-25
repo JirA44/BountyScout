@@ -1,3 +1,13 @@
+## Français
+
+Scanner qui recherche périodiquement des issues GitHub rémunérées et notifie les nouvelles opportunités. Exemple : configurer les filtres puis recevoir les alertes dans GitHub, Telegram ou Discord.
+
+## English
+
+A scanner that periodically finds paid GitHub issues and notifies you about new opportunities. Example: configure filters and receive alerts through GitHub, Telegram, or Discord.
+
+---
+
 # 🎯 Bounty Scout: Hourly Notification System
 
 A lightweight, state-tracking GitHub bounty scanner that runs **hourly**, searches for new open bounties, filters out competitive/crypto spam, and alerts you instantly.
